@@ -10,6 +10,6 @@ However, there are some SteamVR-specific settings that can be found in the Steam
 
 **Enable Hand Tracking (When Supported)**: Enables experimental hand tracking support. Only games developed with SteamVR skeletal inputs can take advantage of this.
 
-**Sharpening**: Enables a sharpening pass prior to streaming the video to CloudXR. Uses AMD Contrast Adaptive Sharpening (CAS). Usually _not_ a good idea to stack up with in-game sharpening, when available.
+**Sharpening**: Enables a sharpening pass prior to streaming the video to CloudXR. Uses AMD Contrast Adaptive Sharpening (CAS). Usually _not_ a good idea to stack up with in-game sharpening, when available. This replaces the use of older mods such as [vrperfkit](https://github.com/fholger/vrperfkit) or OpenXR Toolkit.
 
 
