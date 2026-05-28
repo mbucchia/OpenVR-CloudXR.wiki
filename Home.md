@@ -1,4 +1,6 @@
-# Under construction
+# OpenVR-CloudXR driver is now available in [KRVR](https://krvr.app/) for Apple Vision Pro!
+
+Head to https://krvr.app/ for full instructions.
 
 ## Known issues
 
