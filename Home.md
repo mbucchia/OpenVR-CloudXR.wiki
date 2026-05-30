@@ -1,6 +1,8 @@
 # OpenVR-CloudXR driver is now available in [KRVR](https://krvr.app/) for Apple Vision Pro!
 
-Head to https://krvr.app/ for full instructions.
+**----> HEAD TO [https://krvr.app/](https://krvr.app/) FOR FULL INSTRUCTIONS <----**
+
+# Check out the [[Troubleshooting]] instructions
 
 ## Known issues
 
@@ -24,3 +26,7 @@ This is a limitation of CloudXR, which as of version 6.2, does not correctly han
 
 - This means inability to open the SteamVR dashboard with the menu button
 - This means inability to use L3 and R3 in games
+
+### Donations
+
+Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
