@@ -4,6 +4,8 @@
 
 # Check out the [[Troubleshooting]] instructions
 
+# Take a look at Advanced [[Settings]]
+
 ## Known issues
 
 ### No controller haptics
