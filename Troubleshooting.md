@@ -30,7 +30,7 @@ CloudXR is an OpenXR platform capable of running OpenXR games (such as Beat Sabe
 
 Games developed for SteamVR (aka OpenVR) and not OpenXR cannot run directly with CloudXR, and this is where OpenVR-CloudXR comes at play.
 
-When you run SteamVR with the OpenVR-CloudXR driver, **SteamVR becomes and OpenXR application** and it bridges support for OpenVR games. One very important limitation to understand is that **CloudXR supports EXACTLY ONE OpenXR application running concurrently**. Therefore, when SteamVR is running, it is not possible to start another OpenXR application (since SteamVR is now an OpenXR application).
+When you run SteamVR with the OpenVR-CloudXR driver, **SteamVR becomes an OpenXR application** and it bridges support for OpenVR games. One very important limitation to understand is that **CloudXR supports EXACTLY ONE OpenXR application running concurrently**. Therefore, when SteamVR is running, it is not possible to start another OpenXR application (since SteamVR is now an OpenXR application).
 
 This means that in order to start an OpenXR game, you must either:
 
