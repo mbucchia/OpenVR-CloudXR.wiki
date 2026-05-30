@@ -29,6 +29,13 @@ This is a limitation of CloudXR, which as of version 6.2, does not correctly han
 - This means inability to open the SteamVR dashboard with the menu button
 - This means inability to use L3 and R3 in games
 
+### Room Setup does not persist
+
+This is a limitation of the OpenVR-CloudXR driver.
+
+- This means that a minimum, a Recenter within SteamVR is needed at startup
+- If height is not correctly preserved, re-running the Room Setup in SteamVR is needed at startup
+
 ### Donations
 
 Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
