@@ -16,5 +16,13 @@ There are many 3rd party Add-Ons available for SteamVR and some of them may be i
 
 Once your issue is resolved, you may start turning Add-Ons back ON one at a time to identify the incompatibility.
 
+# Motion Controllers compatibility
+
+By default, OpenVR-CloudXR will present the motion controllers to SteamVR as "PlayStation VR2 Sense" controllers. However, some applications do not correctly handle this type of controller. Instead, it is possible to force OpenVR-CloudXR to impersonate the "Oculus Touch" controllers, which are widely supported. To do this, open the _SteamVR Settings_, then head to _CloudXR_ and switch _Motion Controllers Personality_ to "Oculus Touch".
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/7e4884d4-0607-4cf2-8aee-d0e703d529fd" />
+
+Upon restarting SteamVR, the motion controllers will show up as Oculus Touch controllers, and (hopefully) work properly with games that do not properly support other controller types.
+
 # Understanding SteamVR vs OpenXR integration
 
