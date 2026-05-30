@@ -26,3 +26,18 @@ Upon restarting SteamVR, the motion controllers will show up as Oculus Touch con
 
 # Understanding SteamVR vs OpenXR integration
 
+CloudXR is an OpenXR platform capable of running OpenXR games (such as Beat Saber, Microsoft Flight Simulator) directly without SteamVR.
+
+Games developed for SteamVR (aka OpenVR) and not OpenXR cannot run directly with CloudXR, and this is where OpenVR-CloudXR comes at play.
+
+When you run SteamVR with the OpenVR-CloudXR driver, **SteamVR becomes and OpenXR application** and it bridges support for OpenVR games. One very important limitation to understand is that **CloudXR supports EXACTLY ONE OpenXR application running concurrently**. Therefore, when SteamVR is running, it is not possible to start another OpenXR application (since SteamVR is now an OpenXR application).
+
+This means that in order to start an OpenXR game, you must either:
+
+1. **Exit SteamVR** and run your OpenXR game through your Steam Library, Windows Start Menu, or other launcher;
+
+1. Set up OpenXR applications to run through SteamVR, by setting the OpenXR runtime to SteamVR.
+
+   <img width="600" alt="image" src="https://github.com/user-attachments/assets/4ff44948-4363-41f4-aaec-b510e23930e6" />
+
+Note that running OpenXR applications through SteamVR has both pros and cons - it opens the full SteamVR ecosystem (Dashboard, controller bindings, per-application settings, 3rd party tools such as fpsVR or OVR Toolkit...) but also comes at the cost of added performance overhead.
