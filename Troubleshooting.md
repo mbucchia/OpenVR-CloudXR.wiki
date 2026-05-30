@@ -35,8 +35,8 @@ When you run SteamVR with the OpenVR-CloudXR driver, **SteamVR becomes and OpenX
 This means that in order to start an OpenXR game, you must either:
 
 1. **Exit SteamVR** and run your OpenXR game through your Steam Library, Windows Start Menu, or other launcher;
-
-1. Set up OpenXR applications to run through SteamVR, by setting the OpenXR runtime to SteamVR.
+<br>or
+2. Set up OpenXR applications to run through SteamVR, by setting the OpenXR runtime to SteamVR.
 
    <img width="600" alt="image" src="https://github.com/user-attachments/assets/4ff44948-4363-41f4-aaec-b510e23930e6" />
 
